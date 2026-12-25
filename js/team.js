@@ -59,7 +59,8 @@ const teamMembers = [
     bio: "[Contoh deskripsi] Anggota tim RAMSLEY yang berkontribusi dalam pengolahan konten, validasi interaksi, dan pengembangan solusi digital.",
     focus: ["Frontend", "Content", "Collaboration"],
     skills: ["RAMSLEY Team"],
-    image: "",
+    image: "assets/images/team/rafi.jpg",
+    imagePosition: "center 22%",
     profileUrl: ""
   }
 ];
